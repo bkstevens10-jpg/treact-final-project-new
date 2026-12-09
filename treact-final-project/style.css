@@ -275,7 +275,7 @@ header .row {
               
 
 .header__img--wrapper {
-    width: calc(100% - 40%);
+    width: calc(80% - 40%);
 }
 
 .header__img {
